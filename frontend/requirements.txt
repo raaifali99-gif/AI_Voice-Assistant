@@ -1,0 +1,51 @@
+# BrainCx AI Frontend Requirements
+# Node.js version requirement
+# node >= 16.0.0
+# npm >= 8.0.0
+
+# Core React dependencies (from package.json)
+# Production Dependencies:
+react@^19.1.1
+react-dom@^19.1.1
+react-scripts@5.0.1
+typescript@^4.9.5
+axios@^1.12.2
+livekit-client@^2.15.7
+web-vitals@^2.1.4
+
+# Development and Testing Dependencies:
+@testing-library/dom@^10.4.1
+@testing-library/jest-dom@^6.9.0
+@testing-library/react@^16.3.0
+@testing-library/user-event@^13.5.0
+@types/jest@^27.5.2
+@types/node@^16.18.126
+@types/react@^19.1.16
+@types/react-dom@^19.1.9
+
+# Installation Instructions:
+# 1. Ensure Node.js >= 16.0.0 is installed
+# 2. Run: npm install
+# 3. For development: npm start
+# 4. For production build: npm run build
+
+# Additional recommended dependencies for production:
+# serve (for serving production builds)
+# @types/react-router-dom (if routing is added)
+# styled-components (for advanced styling)
+# @reduxjs/toolkit (for state management)
+# socket.io-client (for additional real-time features)
+
+# Development tools (optional):
+# eslint-config-prettier
+# prettier
+# husky (git hooks)
+# lint-staged
+# @storybook/react (component development)
+
+
+
+
+
+
+
